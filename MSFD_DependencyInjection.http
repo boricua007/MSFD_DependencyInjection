@@ -1,0 +1,6 @@
+@MSFD_DependencyInjection_HostAddress = http://localhost:5084
+
+GET {{MSFD_DependencyInjection_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
