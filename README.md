@@ -135,5 +135,4 @@ MSFD_DependencyInjection/
 - **Instance Tracking**: Unique IDs show when new instances are created
 - **Request Pipeline**: How middleware components interact with services
 
----
-* .NET ASP.NET Core C# Application built for the Microsoft Back-End Development with .NET course as part of the Full-Stack Certification track. This Dependency Injection application showcases fundamental dependency injection concepts / patterns, service lifetime management and middleware pipeline behavior in modern ASP.NET Core applications - essential skills for full-stack software developers.
+.NET ASP.NET Core C# Application built for the Microsoft Back-End Development course as part of the Full-Stack Certification track. This app demonstrates dependency injection development for the ASP.NET Core Dependency Injection project - essential skills for full-stack software developers.
